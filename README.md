@@ -1,6 +1,6 @@
 # n8n-free-lead-capture-alert
 
-> **Verified locally on n8n 2.50.12.** Need this pattern adapted and tested against your CRM, stack, and live payload within 24h? [Book a $29 Fixed-Scope Workflow Rescue →](https://ko-fi.com/c/8e5fb59175)
+> **Verified locally on n8n 2.50.12.** Stuck in a ChatGPT debugging loop on a broken n8n workflow? [Book a $29 n8n Runtime Rescue →](https://ko-fi.com/c/8e5fb59175) *(reproduced and proven green in real n8n within 24h — full refund if I can't reproduce and fix it)*.
 
 A small, boring, reliable n8n workflow: when someone submits the contact form on your
 website, the lead gets checked, saved to a Google Sheet, and your team gets a Slack ping
@@ -206,4 +206,7 @@ credentials: "None stored in the workflow file. The buyer connects their own Goo
 license: "MIT"
 ```
 
-> **Verified locally on n8n 2.50.12.** Need this pattern adapted and tested against your CRM, stack, and live payload within 24h? [Book a $29 Fixed-Scope Workflow Rescue →](https://ko-fi.com/c/8e5fb59175)
+---
+### Need Your Own Broken Workflow Fixed?
+Stuck in a ChatGPT debugging loop on a broken n8n workflow? Send your sanitized `.json` and failing payload — I reproduce the exact error in real n8n, patch it, and deliver an importable `.json` with a 1-click replay test proven green in 24h ($29 flat, full refund if I can't reproduce and fix it).
+*Fixed scope: one isolated failure, one workflow (up to 15 nodes), locally reproducible cases only.* [Book the $29 n8n Runtime Rescue on Ko-fi →](https://ko-fi.com/c/8e5fb59175)
