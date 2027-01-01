@@ -1,9 +1,6 @@
 # n8n-free-lead-capture-alert
 
-> Verified locally on n8n 2.50.12. Need this pattern adapted and tested against your live payload within 24h? Book a $29 Fixed-Scope Workflow Rescue → https://ko-fi.com/c/8e5fb59175
-
-
-> **Want all 7 tested workflows instead of just this one?** The full pack — special price $19 (regular $39) — is here: https://ko-fi.com/s/58430429ca
+> **Verified locally on n8n 2.50.12.** Need this pattern adapted and tested against your CRM, stack, and live payload within 24h? [Book a $29 Fixed-Scope Workflow Rescue →](https://ko-fi.com/c/8e5fb59175)
 
 A small, boring, reliable n8n workflow: when someone submits the contact form on your
 website, the lead gets checked, saved to a Google Sheet, and your team gets a Slack ping
@@ -208,3 +205,5 @@ n8n_version: "n8n 2.x, self-hosted or n8n Cloud; developed and tested on 2.50.12
 credentials: "None stored in the workflow file. The buyer connects their own Google and Slack credentials; the template only carries placeholder references."
 license: "MIT"
 ```
+
+> **Verified locally on n8n 2.50.12.** Need this pattern adapted and tested against your CRM, stack, and live payload within 24h? [Book a $29 Fixed-Scope Workflow Rescue →](https://ko-fi.com/c/8e5fb59175)
