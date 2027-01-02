@@ -41,6 +41,12 @@ No AI, no paid add-ons, and no credentials stored in the file — you connect yo
 Google and Slack credentials after importing, which is exactly why it doesn't break
 every time a SaaS changes its API.
 
+## From the Fix Library
+
+This workflow's fix is documented in the Open n8n Fix Library — a public record of
+real n8n 2.x failures, their root causes and fixes, with test evidence graded
+honestly per entry. All 8 entries live in the library's own repo: https://github.com/Rinto2060/n8n-fix-library
+
 ## Requirements
 
 - n8n 2.x, self-hosted or n8n Cloud (developed and tested on 2.50.12).
@@ -128,45 +134,20 @@ signatures; keep the production URL private either way.
   two rows. For a contact form that's usually what you want (each row is a real
   submission), but it's your call.
 
-## Running it yourself vs. having us keep it running
-
-This workflow is free and complete either way — the file above is the whole
-thing, not a demo. The only difference is who does the upkeep when something
-changes:
-
-|  | On your own (free) | With our Care Plan ($39/mo) |
-|---|---|---|
-| Getting it running | Import and configure it yourself, following the steps above | We install and configure the full pack for you (one-time done-for-you setup, from $49), then keep it running under the plan |
-| The workflow | ✅ This file, the full version | ✅ The full-pack version of it (it's #01 of our 7-workflow pack) |
-| Error alerts | You set them up and keep an eye on them | We configure an error workflow + alerts and review them on business days |
-| Health checks | A weekly look at the executions list, on you | Weekly check done for you — first Catch Report within 7 days, a plain-English health report every month |
-| When it breaks (an endpoint changes, a token expires, a check quietly stops matching) | You find out when a lead goes missing, then debug it | We diagnose and fix it; the run-history ledger we keep means month six's problem gets diagnosed in minutes |
-| Small tweaks (swap an endpoint, change the Slack channel) | DIY | 2 per month included |
-| Updates to the workflow | Re-import and re-configure yourself | Applied for you while subscribed |
-
-The Care Plan covers Mizuki Studio workflows — the full pack, the Starter
-pack, and workflows we installed for you. It doesn't cover other sellers'
-workflows or ones you built yourself, and it's not 24/7 on-call: alerts are
-reviewed on business days.
-
-If you'd rather not think about upkeep, the plan lives in our shop:
-https://ko-fi.com/mizukistudio
-
-If you'd rather run it yourself: genuinely fine. That's what the file is for.
-
 ## More like this
 
-This is the free one. The full pack — all 7 tested workflows (lead capture,
+This is the free one. The full pack — all 8 tested workflows (lead capture,
 RSS drafts, review alerts, ticket triage, invoice reminders, checkout recovery, and the
 0–100 lead-scoring workflow) with a step-by-step Quickstart Guide and sample payloads
 for every workflow — is here:
 
 https://ko-fi.com/s/58430429ca
 
-One workflow from the pack is free in full, too — the Free n8n Mini Pack (the complete
-support-ticket triage workflow, with 2 sample tickets and an import guide, no email wall):
+The fixes behind these workflows are documented in the open, too — the free n8n Fix
+Library records what broke, why, and how it was fixed, with the test evidence graded
+honestly per entry:
 
-https://ko-fi.com/s/beb249e93d
+https://github.com/Rinto2060/n8n-fix-library
 
 Everything else lives in the shop:
 https://ko-fi.com/mizukistudio
