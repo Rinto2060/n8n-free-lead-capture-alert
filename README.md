@@ -1,5 +1,7 @@
 # n8n-free-lead-capture-alert
 
+![Workflow canvas](workflow-canvas.png)
+
 > **Verified locally on n8n 2.50.12.** Stuck in a ChatGPT debugging loop on a broken n8n workflow? [Book a $29 n8n Runtime Rescue →](https://ko-fi.com/c/8e5fb59175) *(reproduced and proven green in real n8n within 24h — full refund if I can't reproduce and fix it)*.
 
 A small, boring, reliable n8n workflow: when someone submits the contact form on your
